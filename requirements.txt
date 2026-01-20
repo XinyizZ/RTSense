@@ -1,0 +1,8 @@
+numpy
+torch>=1.10.0
+pytorch-lightning
+h5py
+scikit-learn
+pykalman
+scipy
+matplotlib
